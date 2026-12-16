@@ -130,9 +130,9 @@ public class StateCreator extends JmolStateCreator {
     if (isAll) {
       s.append(JC.STATE_VERSION_STAMP + Viewer.getJmolVersion() + ";\n");
       if (vwr.isApplet) {
-        app(s, "# fullName = " + PT.esc(vwr.fullName));
-        app(s, "# documentBase = " + PT.esc(Viewer.appletDocumentBase));
-        app(s, "# codeBase = " + PT.esc(Viewer.appletCodeBase));
+        app(s, "//# fullName = " + PT.esc(vwr.fullName));
+        app(s, "//# documentBase = " + PT.esc(Viewer.appletDocumentBase));
+        app(s, "//# codeBase = " + PT.esc(Viewer.appletCodeBase));
         s.append("\n");
       }
     }

@@ -2175,7 +2175,7 @@ public abstract class AtomSetCollectionReader implements GenericLineReader {
 
   public void setChainID(Atom atom, String label, String componentId) {
     int chainID = vwr.getChainID(label, true);
-    if (componentId != null && !componentId.equals(label))
+    if (componentId != null)
       chainID |=  (vwr.getChainID(componentId, true) << 16); 
     atom.setChainID(chainID);
   }
