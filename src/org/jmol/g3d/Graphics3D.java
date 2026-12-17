@@ -790,6 +790,11 @@ final public class Graphics3D extends GData implements JmolRendererInterface {
       } else {
         ((CircleRenderer) circle3d).plotCircleCenteredUnclipped(x, y, z,
             diameter);
+        if (isAntialiased()) {
+          // make this a bit brighter
+          ((CircleRenderer) circle3d).plotCircleCenteredUnclipped(x, y, z,
+            diameter -2);
+        }
       }
     }
     if (colixFill != 0 && setC(colixFill)) {
